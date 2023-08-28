@@ -64,6 +64,19 @@ The start node will be shown as lime concrete, while other nodes are shown as pu
 Does not inhibit their functionality; the change is purely visual.
 
 
+## Kill Nearest Node
+
+* Run Manually: Yes
+* Execute as: any
+* Command: `/function maze:kill_nearest_node`
+
+Description:
+
+Destroys the nearest maze node to the executing player.
+
+Use carefully, this command cannot be undone! If you change your mind, you'll have to replace the node manually.
+
+
 ## Kill Nodes
 
 * Run Manually: Yes

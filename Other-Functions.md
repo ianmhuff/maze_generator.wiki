@@ -4,7 +4,7 @@
 * Execute as: any
 * Command: -
 
-Purpose:
+Description:
 
 The server runs this function once every tick.
 
@@ -12,13 +12,14 @@ It constantly checks for the entities initially spawned by the spawn eggs given 
 
 While there is data set in storage `maze Generating`, it also calls `step` every tick.
 
+
 ## Reset Node
 
 * Run Manually: No
 * Execute as: Node `@e[type=block_display,tag=node]`
 * Command: -
 
-Purpose:
+Description:
 
 Restores the floor and walls surrounding a maze node and clears the air within those walls.
 
@@ -30,13 +31,14 @@ Also removes the tags "current", "visited", "prev_e", "prev_s", "prev_w", and "p
 
 This function is executed by `start_generation` one time as each node present in the world.
 
+
 ## Step
 
 * Run Manually: No
 * Execute as: Node with tag "current" `@e[type=block_display,tag=node,tag=current]`
 * Command: -
 
-Purpose:
+Description:
 
 Represents one "step" of the maze generation algorithm.
 
@@ -46,13 +48,14 @@ Executes `forward` as a random unvisited neighbor, if one exists.
 
 Executes `backtrack` unless an unvisited neighbor is present.
 
+
 ## Forward
 
 * Run Manually: No
 * Execute as: Random unvisited neighbor to node with tag "current" `@e[type=minecraft:block_display,tag=node,tag=!visited,distance=5.5..6.5,sort=random,limit=1]`
 * Command: -
 
-Purpose:
+Description:
 
 Represents one "forward step" of the maze generation algorithm.
 
@@ -60,13 +63,14 @@ Checks 6 blocks in each direction from the executing node for a node with tag "c
 
 Removes tag "current" from all other nodes that have it, and adds it to the executing node.
 
+
 ## Backtrack
 
 * Run Manually: No
 * Execute as: Node with tag "current" `@e[type=block_display,tag=node,tag=current]`
 * Command: -
 
-Purpose:
+Description:
 
 If the executing node also has tag "start", calls `end_generation` to complete maze generation. Otherwise, "backtracks" one node.
 

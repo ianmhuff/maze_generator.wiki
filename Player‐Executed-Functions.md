@@ -20,7 +20,7 @@ In these cases:
 ## Start Generation
 
 * Run Manually: Yes
-* Execute as: player
+* Execute as: any
 * Command: `/function maze:start_generation`
 
 Description:
@@ -39,7 +39,7 @@ It then sets data in storage `maze Generating` to allow `tick` to begin the gene
 ## Hide Nodes
 
 * Run Manually: Yes
-* Execute as: player
+* Execute as: any
 * Command: `/function maze:hide_nodes`
 
 Description:
@@ -52,7 +52,7 @@ Does not inhibit their functionality; the change is purely visual.
 ## Show Nodes
 
 * Run Manually: Yes
-* Execute as: player
+* Execute as: any
 * Command: `/function maze:show_nodes`
 
 Description:
@@ -67,7 +67,7 @@ Does not inhibit their functionality; the change is purely visual.
 ## Kill Nodes
 
 * Run Manually: Yes
-* Execute as: player
+* Execute as: any
 * Command: `/function maze:kill_nodes`
 
 Description:

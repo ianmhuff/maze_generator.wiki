@@ -6,7 +6,7 @@
 * Execute as: player
 * Command: `/function maze:give_node_spawners`
 
-Purpose:
+Description:
 
 Gives the executing player two spawn eggs, which spawn the start node and regular node, respectively.
 
@@ -21,9 +21,9 @@ In these cases:
 
 * Run Manually: Yes
 * Execute as: player
-* Command: `function maze:start_generation`
+* Command: `/function maze:start_generation`
 
-Purpose:
+Description:
 
 Begins generation of the maze.
 
@@ -40,9 +40,9 @@ It then sets data in storage `maze Generating` to allow `tick` to begin the gene
 
 * Run Manually: Yes
 * Execute as: player
-* Command: `function maze:hide_nodes`
+* Command: `/function maze:hide_nodes`
 
-Purpose:
+Description:
 
 Makes maze nodes invisible.
 
@@ -53,9 +53,9 @@ Does not inhibit their functionality; the change is purely visual.
 
 * Run Manually: Yes
 * Execute as: player
-* Command: `function maze:show_nodes`
+* Command: `/function maze:show_nodes`
 
-Purpose:
+Description:
 
 Makes maze nodes visible and updates their color if necessary.
 
@@ -68,9 +68,9 @@ Does not inhibit their functionality; the change is purely visual.
 
 * Run Manually: Yes
 * Execute as: player
-* Command: `function maze:kill_nodes`
+* Command: `/function maze:kill_nodes`
 
-Purpose:
+Description:
 
 Destroys all maze nodes.
 
@@ -81,9 +81,9 @@ Use carefully, this command cannot be undone! If you change your mind, you'll ha
 
 * Run Manually: Yes, situationally
 * Execute as: any
-* Command: `function end_generation`
+* Command: `/function end_generation`
 
-Purpose:
+Description:
 
 Ends the maze generation process.
 

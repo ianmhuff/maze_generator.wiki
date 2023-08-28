@@ -1,7 +1,7 @@
 ## Tick
 
 * Run Manually: No
-* Execute as: any
+* Execute as: server
 * Command: -
 
 Description:

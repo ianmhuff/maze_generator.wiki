@@ -48,6 +48,7 @@ Makes maze nodes invisible.
 
 Does not inhibit their functionality; the change is purely visual.
 
+
 ## Show Nodes
 
 * Run Manually: Yes
@@ -62,6 +63,7 @@ The start node will be shown as lime concrete, while other nodes are shown as pu
 
 Does not inhibit their functionality; the change is purely visual.
 
+
 ## Kill Nodes
 
 * Run Manually: Yes
@@ -73,3 +75,22 @@ Purpose:
 Destroys all maze nodes.
 
 Use carefully, this command cannot be undone! If you change your mind, you'll have to replace all of the nodes manually.
+
+
+## End Generation
+
+* Run Manually: Yes, situationally
+* Execute as: any
+* Command: `function end_generation`
+
+Purpose:
+
+Ends the maze generation process.
+
+Removes the wall to the east of all nodes tagged with "prev_e" with a fill command. This is subsequently done for the other three cardinal directions.
+
+Removes the data from storage `maze Generating`, which halts the calling of `step` every tick.
+
+Notifies players of the completion with a message.
+
+This function is typically run automatically. However, it can be run manually to interrupt an in-progress maze generation. In this case, the walls will be removed for all nodes that have been visited up to that point, likely resulting in an incomplete maze. This can be useful if maze generation is taking longer than expected or desired.
